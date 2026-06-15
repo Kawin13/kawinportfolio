@@ -1,0 +1,105 @@
+/* ============================================================
+   responsive.css — Kawin.D Portfolio
+   ============================================================ */
+
+/* ── Mobile (0–767px) ── */
+@media (max-width: 767px) {
+  :root { --nav-h: 62px; }
+  .btn-menu { display: flex; }
+  .nav-links { display: none; }
+  .nav-logo { font-size: 1.3rem; }
+
+  .hero { padding: 48px 20px 56px; min-height: auto; }
+  .hero-grid { grid-template-columns: 1fr; gap: 38px; }
+  .hero-content { order: 2; }
+  .hero-visual { order: 1; }
+  .hero-image-wrap { max-width: 260px; margin: 0 auto; }
+  .hero-name { font-size: 2.6rem; }
+  .hero-stats { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .hero-actions { flex-direction: column; align-items: flex-start; }
+  .hero-badge { display: none; }
+
+  .section { padding: 60px 20px; }
+  .section-title { font-size: 1.9rem; }
+  .experience-section { padding: 60px 20px; }
+
+  .about-grid { grid-template-columns: 1fr; gap: 36px; }
+  .about-image-wrap { max-width: 240px; margin: 0 auto; }
+  .about-info-grid { grid-template-columns: 1fr; }
+
+  .skill-cards-grid { grid-template-columns: repeat(2, 1fr); }
+  .projects-grid { grid-template-columns: 1fr; }
+  .cert-list { gap: 10px; }
+  .achievements-grid { grid-template-columns: 1fr; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .availability-banner { flex-direction: column; padding: 24px; text-align: center; }
+  .exp-card { flex-direction: column; padding: 24px; }
+
+  .page-hero { padding: 60px 20px 50px; }
+  .page-hero h1 { font-size: 2.1rem; }
+
+  .timeline { padding-left: 26px; }
+  .timeline::before { left: 8px; }
+  .timeline-dot { left: -35px; }
+  .timeline-item { padding: 22px 20px; }
+
+  .site-footer { padding: 30px 20px; }
+  .explore-grid { grid-template-columns: 1fr; }
+}
+
+/* ── Tablet (768–1023px) ── */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .btn-menu { display: flex; }
+  .nav-links { display: none; }
+
+  .hero { padding: 60px 24px; }
+  .hero-grid { grid-template-columns: 1fr 300px; gap: 48px; }
+  .hero-name { font-size: 3.5rem; }
+  .hero-stats { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+
+  .about-grid { grid-template-columns: 280px 1fr; gap: 44px; }
+  .skill-cards-grid { grid-template-columns: repeat(2, 1fr); }
+  .projects-grid { grid-template-columns: repeat(2, 1fr); }
+  .achievements-grid { grid-template-columns: repeat(2, 1fr); }
+  .contact-grid { grid-template-columns: repeat(2, 1fr); }
+  .explore-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ── Desktop (1024px+) ── */
+@media (min-width: 1024px) {
+  .btn-menu { display: none; }
+  .nav-links { display: flex; }
+  .mobile-nav { display: none !important; }
+  .hero-grid { grid-template-columns: 1fr 380px; gap: 80px; }
+  .hero-stats { grid-template-columns: repeat(4, 1fr); }
+  .about-grid { grid-template-columns: 360px 1fr; gap: 72px; }
+  .about-info-grid { grid-template-columns: 1fr 1fr; }
+  .skill-cards-grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+  .projects-grid { grid-template-columns: repeat(2, 1fr); }
+  .contact-grid { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+  .explore-grid { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* ── Large Desktop (1280px+) ── */
+@media (min-width: 1280px) {
+  .hero-grid { grid-template-columns: 1fr 420px; gap: 100px; }
+  .about-grid { grid-template-columns: 400px 1fr; gap: 84px; }
+}
+
+/* ── Print ── */
+@media print {
+  .site-header,.btn-menu,.btn-theme,.hero-actions,.site-footer,.bg-orbs,.mobile-nav { display: none !important; }
+  body { background: #fff; color: #000; }
+  .section { padding: 40px 0; }
+}
+
+/* ── Reduced Motion ── */
+@media (prefers-reduced-motion: reduce) {
+  *,*::before,*::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+  .orb { display: none; }
+  .reveal { opacity: 1; transform: none; }
+}
+
+/* ── Focus States ── */
+:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; border-radius: 4px; }
+[data-theme="dark"] :focus-visible { outline-color: var(--accent); }
